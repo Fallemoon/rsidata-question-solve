@@ -1,6 +1,16 @@
-scholar/out/
-scholar/__pycache__/
+# 依赖与构建产物（三个项目都是源码快照，这些需自行安装/构建）
+node_modules/
+.next/
+out/
+target/
+.cache/
+.turbo/
+
+# Python
 __pycache__/
 *.pyc
+scholar/out/
+
+# 系统
 .DS_Store
 Thumbs.db
