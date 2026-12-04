@@ -30,7 +30,7 @@ docs/                       画布截图 + 后端改动 diff
 | **rsi-data-visual**<br>画布库 | **无代码改动**。带上是因为 platform 的 `package.json` 写的是 `"@horsecoder/visual-core": "file:../rsi-data-visual"`，且入口是 `dist/index.js`，所以 `dist/` 一并带上 |
 
 > 后端工程本身还带有 **skill 编排骨架**（非本次改动，一并附上便于后续接 LLM）：
-> `core-flow/Skills/code/` 下 12 个原子 skill（add / abs / subtract / multiply / divide / max / concat / trim / length / isBlank / uppercase）、
+> `core-flow/Skills/code/` 下 11 个原子 skill（add / abs / subtract / multiply / divide / max / concat / trim / length / isBlank / uppercase）、
 > `core-flow/src/main/resources/flow/Skills/*.json` 与 `flow/Orchestration/flow-add-abs.json`（两 skill 串联的编排示例）、
 > `FLOW_RETRIEVE` 清单接口、`core-integration/request/` 的 OpenAI 兼容客户端。
 > 其中 `gpt-key/key.json` 与 `key-cot.json` **含密钥、不入库**；请复制 `gpt-key/key.example.json` 后填入自己的 `url / key / model`。
