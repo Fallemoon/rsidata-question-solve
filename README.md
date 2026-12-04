@@ -29,6 +29,12 @@ docs/                       画布截图 + 后端改动 diff
 | **rsi-data-platform**<br>前端（dev_main） | ① 新增 `handler/handler/structure.ts` —— 画布 ViewState → `StructurePayload`（剥离坐标/颜色，禁止内嵌取值）<br>② 改 `xpages/Login/index.tsx` —— 画布只画总架构图，右上角「运行」一次跑完 C01~C10 并与 gold 比对<br>③ 新增 `test/scholar_all.ts` / `test/scholar_runs.ts` —— 生成的数据（架构图 / 10 例的 canvases+slots+gold）<br>④ 改 `StandardModelEntity/wrapper.tsx` —— `ifFold` 默认 `false → true`，否则节点只显示标题栏、字段被条件挡住<br>⑤ 改 `StandardModelEntitySingleItem/index.tsx` —— 字段行加结构标注徽章（`● 输出` / `▽ op slot` / `∑ COUNT` / `# 分组` / `↕ dir`） |
 | **rsi-data-visual**<br>画布库 | **无代码改动**。带上是因为 platform 的 `package.json` 写的是 `"@horsecoder/visual-core": "file:../rsi-data-visual"`，且入口是 `dist/index.js`，所以 `dist/` 一并带上 |
 
+> 后端工程本身还带有 **skill 编排骨架**（非本次改动，一并附上便于后续接 LLM）：
+> `core-flow/Skills/code/` 下 12 个原子 skill（add / abs / subtract / multiply / divide / max / concat / trim / length / isBlank / uppercase）、
+> `core-flow/src/main/resources/flow/Skills/*.json` 与 `flow/Orchestration/flow-add-abs.json`（两 skill 串联的编排示例）、
+> `FLOW_RETRIEVE` 清单接口、`core-integration/request/` 的 OpenAI 兼容客户端。
+> 其中 `gpt-key/key.json` 与 `key-cot.json` **含密钥、不入库**；请复制 `gpt-key/key.example.json` 后填入自己的 `url / key / model`。
+
 ## 怎么跑
 
 ```bash

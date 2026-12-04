@@ -6,6 +6,10 @@ target/
 .cache/
 .turbo/
 
+# 密钥文件（不要提交）
+projects/*/core-integration/src/main/resources/gpt-key/key.json
+projects/*/core-integration/src/main/resources/gpt-key/key-cot.json
+
 # Python
 __pycache__/
 *.pyc
