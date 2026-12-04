@@ -13,7 +13,7 @@ import StandardModelLinkWrapper from '@/components/StandardModelLink/wrapper';
 import { refreshCanvasLocked, setView } from './handler/handler/diagramHandler';
 import { toRequestEnvelope } from './handler/handler/structure';
 
-import { flowRun } from '@/src/flows/com.horsecoder.common.whuTalent.dataTesting.core/Run';
+import { flowRun } from '@/src/flows/com.horsecoder.common.whuTalent.skillTesting.core/Run';
 import { scholarAllArch } from './test/scholar_all';
 import { scholarRunOrder, scholarCanvases, scholarSlots, scholarGold } from './test/scholar_runs';
 

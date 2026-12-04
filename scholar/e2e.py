@@ -30,7 +30,7 @@ sys.path.insert(0, str(HERE))
 
 from to_structure import to_structure  # noqa: E402
 
-FLOW_ID = "@com.horsecoder.common.whuTalent.dataTesting.core/FLOW_RUN"
+FLOW_ID = "@com.horsecoder.common.whuTalent.skillTesting.core/FLOW_RUN"
 DEFAULT_URL = "http://localhost:3000/dataTesting-core/api/engine/flow"
 
 
